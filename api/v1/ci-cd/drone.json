@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "1.0",
-    "generated_at": "2026-12-07T17:52:49.233Z",
+    "generated_at": "2026-12-08T05:57:58.736Z",
     "spec_version": "2.0"
   },
   "tool": {
@@ -73,7 +73,7 @@
       "word_count": 1287,
       "estimated_read_time": "7 min",
       "has_readme": true,
-      "last_built": "2026-12-07T17:51:30.568Z"
+      "last_built": "2026-12-08T05:56:52.525Z"
     }
   }
 }
