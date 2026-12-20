@@ -2,10 +2,10 @@
   "category": {
     "name": "search-engines",
     "display_name": "Search engines",
-    "total_guides": 9
+    "total_guides": 10
   },
   "meta": {
-    "generated_at": "2026-12-20T11:26:22.468Z",
+    "generated_at": "2026-12-20T20:57:52.200Z",
     "api_version": "1.0"
   },
   "guides": [
@@ -234,6 +234,51 @@
       "site": "https://howtomgr.github.io/search-engines/opensearch/",
       "api": "https://howtomgr.github.io/api/v1/search-engines/opensearch.json",
       "github": "https://github.com/howtomgr/opensearch"
+    },
+    {
+      "name": "quickwit",
+      "title": "quickwit Installation Guide",
+      "description": "quickwit is a free and open-source search engine for logs. Quickwit provides cloud-native search engine for log management",
+      "difficulty_level": "intermediate",
+      "estimated_setup_time": "15-30 minutes",
+      "language": null,
+      "stars": 0,
+      "maintenance_status": "active",
+      "supported_os": [
+        "rhel",
+        "centos",
+        "rocky",
+        "almalinux",
+        "debian",
+        "ubuntu",
+        "arch",
+        "alpine",
+        "opensuse",
+        "sles",
+        "macos",
+        "freebsd",
+        "windows"
+      ],
+      "features": [
+        "multi-os-support",
+        "comprehensive-documentation",
+        "security-hardening",
+        "performance-optimization",
+        "backup-restore-procedures",
+        "troubleshooting-guides"
+      ],
+      "tags": [
+        "search-engines",
+        "containerization",
+        "observability",
+        "data-storage",
+        "networking",
+        "security",
+        "data-protection"
+      ],
+      "site": "https://howtomgr.github.io/search-engines/quickwit/",
+      "api": "https://howtomgr.github.io/api/v1/search-engines/quickwit.json",
+      "github": "https://github.com/howtomgr/quickwit"
     },
     {
       "name": "solr",
