@@ -7,15 +7,15 @@
     "documentation": "https://howtomgr.github.io/api/docs"
   },
   "meta": {
-    "total_guides": 584,
+    "total_guides": 568,
     "total_categories": 102,
-    "last_updated": "2026-12-19T20:46:05.585Z"
+    "last_updated": "2026-12-20T11:26:22.455Z"
   },
   "categories": [
     {
       "name": "miscellaneous",
       "display_name": "Miscellaneous",
-      "count": 245,
+      "count": 237,
       "url": "https://howtomgr.github.io/miscellaneous/",
       "api_url": "https://howtomgr.github.io/api/v1/miscellaneous.json"
     },
@@ -57,7 +57,7 @@
     {
       "name": "workflow-engines",
       "display_name": "Workflow engines",
-      "count": 11,
+      "count": 10,
       "url": "https://howtomgr.github.io/workflow-engines/",
       "api_url": "https://howtomgr.github.io/api/v1/workflow-engines.json"
     },
@@ -169,14 +169,14 @@
     {
       "name": "network-monitoring",
       "display_name": "Network monitoring",
-      "count": 7,
+      "count": 6,
       "url": "https://howtomgr.github.io/network-monitoring/",
       "api_url": "https://howtomgr.github.io/api/v1/network-monitoring.json"
     },
     {
       "name": "distributed-storage",
       "display_name": "Distributed storage",
-      "count": 9,
+      "count": 8,
       "url": "https://howtomgr.github.io/distributed-storage/",
       "api_url": "https://howtomgr.github.io/api/v1/distributed-storage.json"
     },
@@ -316,14 +316,14 @@
     {
       "name": "xmpp-servers",
       "display_name": "Xmpp servers",
-      "count": 3,
+      "count": 2,
       "url": "https://howtomgr.github.io/xmpp-servers/",
       "api_url": "https://howtomgr.github.io/api/v1/xmpp-servers.json"
     },
     {
       "name": "search-engines",
       "display_name": "Search engines",
-      "count": 10,
+      "count": 9,
       "url": "https://howtomgr.github.io/search-engines/",
       "api_url": "https://howtomgr.github.io/api/v1/search-engines.json"
     },
@@ -379,7 +379,7 @@
     {
       "name": "api-gateways",
       "display_name": "Api gateways",
-      "count": 9,
+      "count": 8,
       "url": "https://howtomgr.github.io/api-gateways/",
       "api_url": "https://howtomgr.github.io/api/v1/api-gateways.json"
     },
@@ -566,13 +566,6 @@
       "api_url": "https://howtomgr.github.io/api/v1/voice-chat.json"
     },
     {
-      "name": "file-sharing",
-      "display_name": "File sharing",
-      "count": 2,
-      "url": "https://howtomgr.github.io/file-sharing/",
-      "api_url": "https://howtomgr.github.io/api/v1/file-sharing.json"
-    },
-    {
       "name": "data-processing",
       "display_name": "Data processing",
       "count": 1,
@@ -617,9 +610,16 @@
     {
       "name": "firewalls",
       "display_name": "Firewalls",
-      "count": 2,
+      "count": 1,
       "url": "https://howtomgr.github.io/firewalls/",
       "api_url": "https://howtomgr.github.io/api/v1/firewalls.json"
+    },
+    {
+      "name": "file-sharing",
+      "display_name": "File sharing",
+      "count": 1,
+      "url": "https://howtomgr.github.io/file-sharing/",
+      "api_url": "https://howtomgr.github.io/api/v1/file-sharing.json"
     },
     {
       "name": "iot-development",
@@ -809,7 +809,6 @@
       "/api/v1/team-chat.json",
       "/api/v1/caching.json",
       "/api/v1/voice-chat.json",
-      "/api/v1/file-sharing.json",
       "/api/v1/data-processing.json",
       "/api/v1/network-analysis.json",
       "/api/v1/artificial-intelligence.json",
@@ -817,6 +816,7 @@
       "/api/v1/vulnerability-management.json",
       "/api/v1/vpn.json",
       "/api/v1/firewalls.json",
+      "/api/v1/file-sharing.json",
       "/api/v1/iot-development.json",
       "/api/v1/container-management.json",
       "/api/v1/alerting.json",
@@ -1160,9 +1160,7 @@
       "/api/v1/miscellaneous/nebula.json",
       "/api/v1/miscellaneous/netbird.json",
       "/api/v1/miscellaneous/netdata.json",
-      "/api/v1/network-monitoring/netflow.json",
       "/api/v1/network-monitoring/nethogs.json",
-      "/api/v1/file-sharing/nextcloud.json",
       "/api/v1/artifact-repositories/nexus.json",
       "/api/v1/web-servers/nginx.json",
       "/api/v1/miscellaneous/nginx_unit.json",
@@ -1178,10 +1176,7 @@
       "/api/v1/dns-servers/nsd.json",
       "/api/v1/message-queues/nsq.json",
       "/api/v1/miscellaneous/ntopng.json",
-      "/api/v1/miscellaneous/nzbget.json",
       "/api/v1/miscellaneous/obs_studio.json",
-      "/api/v1/miscellaneous/observium.json",
-      "/api/v1/api-gateways/ocelot.json",
       "/api/v1/miscellaneous/ocserv.json",
       "/api/v1/business-applications/odoo.json",
       "/api/v1/artificial-intelligence/ollama.json",
@@ -1205,12 +1200,10 @@
       "/api/v1/miscellaneous/openvas.json",
       "/api/v1/vpn/openvpn.json",
       "/api/v1/firewalls/opnsense.json",
-      "/api/v1/distributed-storage/orangefs.json",
       "/api/v1/e-commerce/oscommerce.json",
       "/api/v1/security-monitoring/osquery.json",
       "/api/v1/miscellaneous/ossec-hids.json",
       "/api/v1/documentation/outline.json",
-      "/api/v1/miscellaneous/overseerr.json",
       "/api/v1/miscellaneous/ovirt.json",
       "/api/v1/file-sharing/owncloud.json",
       "/api/v1/miscellaneous/packer.json",
@@ -1218,7 +1211,6 @@
       "/api/v1/miscellaneous/payload.json",
       "/api/v1/miscellaneous/peertube.json",
       "/api/v1/static-site-generators/pelican.json",
-      "/api/v1/firewalls/pfsense.json",
       "/api/v1/database-management/pgadmin.json",
       "/api/v1/miscellaneous/phabricator.json",
       "/api/v1/miscellaneous/photoprism.json",
@@ -1238,18 +1230,11 @@
       "/api/v1/databases/postgresql.json",
       "/api/v1/miscellaneous/pdns-server.json",
       "/api/v1/dns-servers/powerdns.json",
-      "/api/v1/workflow-engines/prefect.json",
       "/api/v1/e-commerce/prestashop.json",
-      "/api/v1/miscellaneous/pritunl.json",
       "/api/v1/miscellaneous/privacyidea.json",
       "/api/v1/miscellaneous/projectsend.json",
       "/api/v1/monitoring/prometheus.json",
       "/api/v1/alerting/alertmanager.json",
-      "/api/v1/miscellaneous/promtail.json",
-      "/api/v1/xmpp-servers/prosody.json",
-      "/api/v1/miscellaneous/prowlarr.json",
-      "/api/v1/miscellaneous/proxmox-ve.json",
-      "/api/v1/miscellaneous/prtg.json",
       "/api/v1/miscellaneous/psitransfer.json",
       "/api/v1/gaming/pufferpanel.json",
       "/api/v1/package-repositories/pulp.json",
@@ -1262,7 +1247,6 @@
       "/api/v1/mail-servers/qmail.json",
       "/api/v1/container-registries/quay.json",
       "/api/v1/miscellaneous/questdb.json",
-      "/api/v1/search-engines/quickwit.json",
       "/api/v1/message-queues/rabbitmq.json",
       "/api/v1/miscellaneous/radarr.json",
       "/api/v1/webmail/rainloop.json",
